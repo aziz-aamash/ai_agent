@@ -1,0 +1,21 @@
+# secrets
+.env
+.env.*
+!.env.example
+!.env.local.example
+
+# python
+backend/.venv/
+__pycache__/
+*.pyc
+
+# node
+frontend/node_modules/
+frontend/.next/
+frontend/next-env.d.ts
+
+# logs (may contain repo names and file paths)
+backend/logs/
+
+# Gemini review cache (hashes + verdicts, no source code)
+backend/cache/
